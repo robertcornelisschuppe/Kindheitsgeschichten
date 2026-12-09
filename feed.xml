@@ -109,5 +109,24 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
+     <!-- Spezialfolge -->
+    <item>
+      <title>Spezial – Interview mit Trickfilmmacher Dr. Jörg Herrmann</title>
+         <description>
+          <p>Trickfilme mit Figuren in Scherenschnittoptik – das ist die Spezialität von Dr. Jörg Herrmann. Seit vielen Jahren produziert er in seinem Studio in Kreischa Filme für jung und alt. Zu DDR-Zeiten war er zunächst für die DEFA tätig. Später produzierte er als Selbständiger Abendgrüße für "Unser Sandmännchen". In diesem Interview berichtet er von seiner Arbeit, wie er überhaupt zum Trickfilm kam und wir sprechen über seinem Film "Der überlistete Bär".</p>
+          <p>Besucht uns zur Ausstellung <a href="https://www.slub-dresden.de/besuchen/ausstellungen-buchmuseum/archiv-der-ausstellungen/ausstellungen-2026/von-hans-huckebein-bis-conni-kinder-und-jugendliteratur-im-wandel-der-zeiten">Von Hans Huckebein bis Conni: Kinder- und Jugendliteratur im Wandel der Zeiten</a>⁠⁠⁠⁠ in der SLUB Dresden!</p>
+          <p>Moderation: Robert C. Schuppe</p>
+          <p>Musik: Bring Me Home von ⁠Scott Gratton⁠ ist unter einer ⁠Attribution-NonCommercial License⁠ lizensiert.</p>
+         </description>
+      <pubDate>Wen, 09 Dez 2025 16:00:00 +0100</pubDate>
+      
+      <!-- Der Link zur eigentlichen Audio-Datei auf GitHub Pages -->
+      <enclosure url="https://robertcornelisschuppe.github.io/Kindheitsgeschichten/Spezial_Herrmann.mp3" length="15550000" type="audio/mpeg" />
+      
+      <guid isPermaLink="false">kindheitsgeschichten-ep-spezial</guid>
+      <itunes:duration>00:15:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
   </channel>
 </rss>
