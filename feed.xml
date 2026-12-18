@@ -128,5 +128,45 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
+     <!-- Folge 5 -->
+    <item>
+      <title>Folge 5 – Oh, wie schön ist Panama!</title>
+         <description>
+               <p>In die große, weite Welt ziehen, nur um zu merken, wie schön es eigentlich bei sich zu Hause ist – in "Oh, wie schön ist Panama" hat Janosch dieses Prinzip auf charmante Weise auf die Spitze getrieben. Anlässlich des Todes dieses ikonischen und unangepassten Kinderbuchautors beschäftigen wir uns in dieser Folge mit seinem bekanntesten Buch.</p>
+               <p>Besucht uns zur Ausstellung <a href="https://www.slub-dresden.de/besuchen/ausstellungen-buchmuseum/archiv-der-ausstellungen/ausstellungen-2026/von-hans-huckebein-bis-conni-kinder-und-jugendliteratur-im-wandel-der-zeiten">Von Hans Huckebein bis Conni: Kinder- und Jugendliteratur im Wandel der Zeiten</a>⁠⁠⁠⁠ in der SLUB Dresden!</p>
+               <p>Moderation: Robert C. Schuppe</p>
+               <p>Sprecherin: Cindy Sager</p>
+                <p>Musik: Bring Me Home von ⁠Scott Gratton⁠ ist unter einer ⁠Attribution-NonCommercial License⁠ lizensiert.</p>
+         </description>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 +0100</pubDate>
+      
+      <!-- Der Link zur eigentlichen Audio-Datei auf GitHub Pages -->
+      <enclosure url="https://robertcornelisschuppe.github.io/Kindheitsgeschichten/5_Oh_wie_schön_ist_Panama.mp3" length="13540000" type="audio/mpeg" />
+      
+      <guid isPermaLink="false">kindheitsgeschichten-ep-005</guid>
+      <itunes:duration>00:13:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+ <!-- Folge 6 -->
+    <item>
+      <title>Folge 6 – Zehn jagen Mr. X</title>
+         <description>
+               <p>Emil und die Detektive, nur in Kalifornien? Erika Manns „Zehn jagen Mr. X“ erzählt die Geschichte einer Kinderbande, die während des Zweiten Weltkriegs einen deutschen Saboteur in den USA jagt. In der Folge beschäftigen wir uns mit der Frage, wie fremde Länder zum Schauplatz für Kindergeschichten werden und welche Rolle das Politische in diesen spielt.</p>
+               <p>Besucht uns zur Ausstellung <a href="https://www.slub-dresden.de/besuchen/ausstellungen-buchmuseum/archiv-der-ausstellungen/ausstellungen-2026/von-hans-huckebein-bis-conni-kinder-und-jugendliteratur-im-wandel-der-zeiten">Von Hans Huckebein bis Conni: Kinder- und Jugendliteratur im Wandel der Zeiten</a>⁠⁠⁠⁠ in der SLUB Dresden!</p>
+               <p>Moderation: Robert C. Schuppe</p>
+               <p>Sprecherin: Cindy Sager</p>
+                <p>Musik: Bring Me Home von ⁠Scott Gratton⁠ ist unter einer ⁠Attribution-NonCommercial License⁠ lizensiert.</p>
+         </description>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0100</pubDate>
+      
+      <!-- Der Link zur eigentlichen Audio-Datei auf GitHub Pages -->
+      <enclosure url="https://robertcornelisschuppe.github.io/Kindheitsgeschichten/6_Zehn_jagen_Mr_X.mp3" length="13400000" type="audio/mpeg" />
+      
+      <guid isPermaLink="false">kindheitsgeschichten-ep-006</guid>
+      <itunes:duration>00:13:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
   </channel>
 </rss>
